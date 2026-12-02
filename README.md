@@ -1,103 +1,116 @@
-# 🚀 Brian Githiji — Developer & Trader
+# Brian Githiji | Software Developer & Trader
 
-Welcome to my GitHub profile!  
-I’m a passionate developer focused on building powerful tools with Python and Django, while also growing as a profitable trader. I enjoy creating systems that solve real problems, especially in trading, automation, and analytics.
+Welcome to my GitHub profile.
 
----
+I'm a software developer focused on building practical, scalable applications using Python and modern web technologies. My primary interests include backend development, automation, financial technology, and data-driven systems.
 
-## 💻 What I’m Working On
-
-- 📈 Advanced Trading Performance Tracker
-- 🔁 MT5 Trade Copier with Risk Management
-- 🧠 AI-Powered Trading Journal
-- 🌐 Django Web Applications
-- 📊 Strategy Analytics & Performance Visualization
-- ⚡ Automation Tools using Python
+With a background in trading, I enjoy combining software engineering and financial markets to develop tools that solve real-world problems.
 
 ---
 
-## 🛠️ Tech Stack
+## What I'm Working On
 
-### Languages
+- Trading Performance and Analytics Platform
+- MetaTrader 5 Trade Copier and Risk Management System
+- AI-Powered Trading Journal
+- Django Web Applications and REST APIs
+- Trading Strategy Analytics and Visualization
+- Python-Based Automation Tools
+
+---
+
+## Technical Skills
+
+**Programming Languages**
 - Python
 - JavaScript
-- HTML
-- CSS
+- Java
 - SQL
+- HTML5
+- CSS3
 
-### Frameworks & Tools
+**Frameworks and Technologies**
 - Django
+- Spring Boot
 - Tailwind CSS
+- REST API Development
 - MySQL
-- Git & GitHub
+- SQLite
+- PostgreSQL
+
+**Tools and Platforms**
+- Git and GitHub
 - Linux / Ubuntu
 - Docker
-- MetaTrader5 API
+- MetaTrader 5 API
 
 ---
 
-## 📌 Current Goals
+## Featured Projects
 
-- Building high-quality trading tools
-- Improving backend engineering skills
-- Learning mobile app development
-- Creating scalable systems for traders
+### Trading Performance Tracker
+A Django-based trading analytics platform designed to help traders monitor and evaluate their performance.
+
+Key features:
+- Performance and profitability analytics
+- Win rate and drawdown tracking
+- Equity curve visualization
+- Strategy performance analysis
+- Trading journal and emotional tracking
+- Trade history management
+
+### MetaTrader 5 Trade Copier
+A Python-powered trade management and copying system designed for multi-account trading environments.
+
+Key features:
+- Multi-account support
+- Risk-based position sizing
+- Automated trade copying
+- Stop-loss and take-profit management
+- Partial closures and trailing stops
+- Graphical account management interface
+
+### AI-Powered Trading Journal
+An intelligent journaling system designed to help traders evaluate their trading decisions and improve consistency.
+
+Key features:
+- AI-assisted journal feedback
+- Emotional and behavioral analysis
+- Trading discipline monitoring
+- Session-based performance analysis
+- Strategy adherence tracking
+
+---
+
+## Current Focus
+
+- Building scalable backend applications
+- Improving software architecture and system design
+- Exploring AI and machine learning integrations
+- Developing mobile applications
+- Expanding cloud deployment and DevOps knowledge
 - Contributing to open-source projects
 
 ---
 
-## 📊 Featured Projects
+## Areas of Interest
 
-### 📈 Trading Performance Dashboard
-A modern Django-based platform for tracking:
-- Win rate
-- Drawdown
-- Strategy performance
-- Emotional discipline
-- Trade analytics
-- Chart uploads & journaling
-
-### 🔁 MT5 Trade Copier
-A Python-powered copier with:
-- Multi-account support
-- Risk-based lot sizing
-- GUI management system
-- Fast trade execution
-
-### 🤖 Smart Trading Journal
-AI-assisted journaling system that analyzes:
-- Trading emotions
-- Discipline patterns
-- Strategy consistency
-- Session performance
+- Backend Engineering
+- Financial Technology (FinTech)
+- Trading Systems and Automation
+- Artificial Intelligence
+- Data Analytics
+- Open-Source Software
+- Linux and Systems Engineering
 
 ---
 
-## 🌱 Currently Learning
+## Connect With Me
 
-- Advanced Django Architecture
-- Mobile App Development
-- AI Integrations
-- Cloud Deployment
-- System Design
+- **GitHub:** [github.com/githiji](https://github.com/githiji)
+- **Portfolio:** Coming Soon
+- **Email:** smildo041@gmail.com
 
 ---
 
-## ⚡ Fun Facts
-
-- I use price action and market structure in trading
-- I enjoy building tools that improve trader discipline
-- Linux enthusiast 🐧
-- I enjoy horror movies 🎬
-
----
-
-## 📫 Connect With Me
-
-- GitHub: `github.com/githiji'
-- Portfolio: `Coming Soon`
-- Email: `smildo041@gmail.com`
-
----
-
-# ⭐ “Build systems. Improve daily. Stay consistent.”
+**Build systems. Solve problems. Improve continuously.**
